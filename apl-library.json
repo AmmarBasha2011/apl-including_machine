@@ -1,0 +1,20 @@
+{
+  "name": "including_machine",
+  "package": "including-machine",
+  "version": "1.0.0",
+  "title": "مكتبة including_machine للغة APL",
+  "description": "مكتبة including_machine للغة APL. كلمات عربية للغة APL تلف حزمة including_machine.",
+  "entry": "including_machine_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "including-machine"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "including_machine"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-including_machine"
+}
